@@ -1,0 +1,20 @@
+/* Write your code here. */
+.app-container {
+  background: linear-gradient(#9796f0, #fbc7d4);
+  min-height: 100vh;
+}
+
+.game-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.emoji-list {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 700px;
+  justify-content: center;
+  padding: 0;
+}
